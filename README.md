@@ -12,11 +12,11 @@ Projects completed during two virtual internships: ShadowFox and Cognorise Infot
 Requirements: Python 3.9 or newer. No packages to install.
 
 ```bash
-python main.py                          # menu that runs each project
+python main.py                          # starts Hangman
 python -m unittest test_internships.py  # tests
 ```
 
-Each script also runs on its own, for example `python ShadowFox/Hangman.py`. `index.html` has browser versions of Hangman and the password generator.
+`main.py` prints a menu but always starts Hangman; run the other scripts directly, for example `python "Cognorise-Infotech/calculator.py"`. `index.html` has browser versions of Hangman and the password generator.
 
 ## Licence
 
