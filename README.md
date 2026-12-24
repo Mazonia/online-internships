@@ -1,43 +1,23 @@
-# Online Internships Portfolio: ShadowFox & Cognorise Infotech
+# Online internships
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-green.svg)](https://www.python.org/)
-[![Tests](https://img.shields.io/badge/Tests-Passing-emerald.svg)](test_internships.py)
-[![Code of Conduct](https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg)](CODE_OF_CONDUCT.md)
+Projects completed during two virtual internships: ShadowFox and Cognorise Infotech.
 
-**Online Internships Portfolio** is a consolidated repository housing software engineering projects completed during virtual internships at **ShadowFox** and **Cognorise Infotech**.
+| Folder | Internship | Projects |
+|---|---|---|
+| [`ShadowFox`](ShadowFox/) | ShadowFox, Python | Hangman with categories and an ASCII gallows |
+| [`Cognorise-Infotech`](Cognorise-Infotech/) | Cognorise Infotech, Python | Password generator, calculator, countdown timer |
 
----
+## Run it
 
-## 📁 Consolidated Internship Projects
+Requirements: Python 3.9 or newer. No packages to install.
 
-| Internship Directory | Focus | Key Projects |
-| :--- | :--- | :--- |
-| 🦊 [`ShadowFox`](ShadowFox/) | Python Software Engineering | Interactive Object-Oriented Hangman game featuring ASCII visual stage renderer, category selection, and word banks. |
-| ⚡ [`Cognorise-Infotech`](Cognorise-Infotech/) | Core Python & Scripting Utilities | Secure Random Password Generator, Countdown Timer, and Calculator routines. |
-
----
-
-## 🚀 Quick Start
-
-### 1. Interactive Web Dashboard
-Open [`index.html`](index.html) directly in any web browser to play Hangman and generate secure passwords live.
-
-### 2. Command-Line Portfolio Runner
 ```bash
-python main.py
+python main.py                          # menu that runs each project
+python -m unittest test_internships.py  # tests
 ```
 
-### 3. Run Automated Tests
-```bash
-python -m unittest test_internships.py
-```
+Each script also runs on its own, for example `python ShadowFox/Hangman.py`. `index.html` has browser versions of Hangman and the password generator.
 
----
+## Licence
 
-## 🛡️ Governance & Guidelines
-
-- **[Code of Conduct](CODE_OF_CONDUCT.md)**
-- **[Contributing Guide](CONTRIBUTING.md)**
-- **[Security Policy](SECURITY.md)**
-- **[License](LICENSE)**
+MIT. See [LICENSE](LICENSE).
